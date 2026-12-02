@@ -1,0 +1,44 @@
+produto;categoria;unidade;preco;disponivel
+Banana prata;Frutas;kg;5,99;sim
+Banana nanica;Frutas;kg;4,99;sim
+Maçã gala;Frutas;kg;9,99;sim
+Laranja pera;Frutas;kg;3,99;sim
+Limão taiti;Frutas;kg;4,49;sim
+Mamão formosa;Frutas;kg;4,99;sim
+Mamão papaya;Frutas;un;4,50;sim
+Melancia;Frutas;kg;2,99;sim
+Melão amarelo;Frutas;kg;4,99;sim
+Abacaxi pérola;Frutas;un;6,00;sim
+Manga tommy;Frutas;kg;5,99;sim
+Goiaba;Frutas;kg;6,99;sim
+Uva roxa;Frutas;bandeja;8,99;sim
+Maracujá;Frutas;kg;7,99;sim
+Acerola;Frutas;kg;8,00;sim
+Caju;Frutas;bandeja;7,00;nao
+Abacate;Frutas;kg;7,49;sim
+Coco verde;Frutas;un;3,50;sim
+Tomate;Legumes;kg;6,99;sim
+Cebola;Legumes;kg;4,99;sim
+Cebola roxa;Legumes;kg;6,49;sim
+Batata inglesa;Legumes;kg;5,49;sim
+Batata doce;Legumes;kg;4,49;sim
+Cenoura;Legumes;kg;4,99;sim
+Beterraba;Legumes;kg;5,49;sim
+Pimentão verde;Legumes;kg;7,99;sim
+Pepino;Legumes;kg;4,99;sim
+Chuchu;Legumes;kg;3,99;sim
+Abóbora jerimum;Legumes;kg;3,49;sim
+Macaxeira;Legumes;kg;3,99;sim
+Inhame;Legumes;kg;8,99;sim
+Quiabo;Legumes;kg;9,99;sim
+Maxixe;Legumes;kg;8,99;sim
+Alho;Temperos;kg;29,90;sim
+Alface crespa;Verduras;un;2,50;sim
+Alface americana;Verduras;un;3,50;sim
+Coentro;Verduras;maço;2,00;sim
+Cebolinha;Verduras;maço;2,00;sim
+Cheiro-verde;Verduras;maço;2,50;sim
+Couve;Verduras;maço;3,00;sim
+Repolho;Verduras;kg;3,99;sim
+Pimenta de cheiro;Temperos;bandeja;3,00;sim
+Ovos brancos;Outros;dúzia;9,99;sim
